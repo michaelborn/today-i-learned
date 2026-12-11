@@ -42,6 +42,8 @@ Developer things, both little and small, which I learned along the way.
 - [linux](linux)
   - [apt](linux/apt)
     - [remove-apt-repository](linux/apt/remove-apt-repository.md)
+  - [xmodmap](linux/xmodmap)
+    - [disable-suspend-key](linux/xmodmap/disable-suspend-key.md)
 - [mysql](mysql)
   - [cant-add-index-to-view](mysql/cant-add-index-to-view.md)
   - [grant-permissions-for-mysql-dump](mysql/grant-permissions-for-mysql-dump.md)
